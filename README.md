@@ -114,7 +114,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 560px), (min-width: 768px) and (max-width: 1000px)" srcset="./assets/zg-activity-mobile.svg">
-    <img src="./assets/zg-activity.svg" width="100%" alt="Activity: 667 commits, 33 active days, longest streak 14 days. Busiest week: 394 contributions, week of Nov 1. A cyclist climbs an elevation profile charting contributions per week.">
+    <img src="./assets/zg-activity.svg" width="100%" alt="Activity: 668 commits, 34 active days, longest streak 14 days. Busiest week: 394 contributions, week of Nov 1. A cyclist climbs an elevation profile charting contributions per week.">
   </picture>
 </p>
 
@@ -132,6 +132,7 @@
 | Nov 29 | 19 |
 | Dec 6 | 10 |
 | Dec 13 | 21 |
+| Dec 20 | 1 |
 
 </details>
 <!-- zg-activity:end -->
